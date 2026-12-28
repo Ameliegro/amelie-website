@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road trips | Amelie Groeschel</title>
+<meta name="description" content="Road trip photos and routes.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="wordmark" href="index.html"><img src="assets/amelie-groeschel.svg" width="458" height="33" alt="Amelie Groeschel"></a>
+    <nav aria-label="Main">
+      <a href="portfolio.html" class="swap" data-text="Portfolio"><span>Portfolio</span></a>
+      <a href="resume.html" class="swap" data-text="Resume"><span>Resume</span></a>
+      <a href="hobbies.html" aria-current="page" class="swap" data-text="Hobbies"><span>Hobbies</span></a>
+      <a href="more.html" class="swap" data-text="More"><span>More</span></a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+<p class="back-link"><a href="hobbies.html" class="swap" data-text="Back"><span>Back</span></a></p>
+<h1>Road trips</h1>
+<img class="map" src="assets/usa.svg" width="1146" height="756" alt="Map of the United States with a dashed route running from coast to coast">
+<div class="gallery">
+  <a href="assets/road-trips/sequoias.jpg" data-view><img src="assets/road-trips/sequoias-small.jpg" width="675" height="900" loading="lazy" alt="Looking up between giant sequoias"></a>
+  <a href="assets/road-trips/bryce-canyon.jpg" data-view><img src="assets/road-trips/bryce-canyon-small.jpg" width="675" height="900" loading="lazy" alt="Bryce Canyon in the snow"></a>
+  <a href="assets/road-trips/hot-springs.jpg" data-view><img src="assets/road-trips/hot-springs-small.jpg" width="675" height="900" loading="lazy" alt="Hot Springs National Park, Arkansas"></a>
+  <a href="assets/road-trips/bison.jpg" data-view><img src="assets/road-trips/bison-small.jpg" width="675" height="900" loading="lazy" alt="Bison on the plains"></a>
+  <a class="wide" href="assets/road-trips/yosemite.jpg" data-view><img src="assets/road-trips/yosemite-small.jpg" width="900" height="675" loading="lazy" alt="Yosemite Falls"></a>
+  <a class="wide" href="assets/road-trips/pizza.jpg" data-view><img src="assets/road-trips/pizza-small.jpg" width="900" height="675" loading="lazy" alt="Pizza break in the snow"></a>
+  <a class="wide" href="assets/road-trip-snow.jpg" data-view><img src="assets/road-trip-snow-small.jpg" width="683" height="512" alt="Hiker in a snowy pine forest below a mountain"></a>
+  <a class="wide" href="assets/road-trip-canyon.jpg" data-view><img src="assets/road-trip-canyon-small.jpg" width="683" height="512" alt="Hiker climbing through a red rock canyon"></a>
+</div>
+<dialog class="viewer" aria-label="Image viewer">
+  <img alt="">
+  <p></p>
+  <div><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Back</button></div>
+</dialog>
+<script src="viewer.js"></script>
+</main>
+</body>
+</html>

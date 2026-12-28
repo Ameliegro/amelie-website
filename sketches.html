@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketches | Amelie Groeschel</title>
+<meta name="description" content="Sketches by Amelie Groeschel.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="wordmark" href="index.html"><img src="assets/amelie-groeschel.svg" width="458" height="33" alt="Amelie Groeschel"></a>
+    <nav aria-label="Main">
+      <a href="portfolio.html" class="swap" data-text="Portfolio"><span>Portfolio</span></a>
+      <a href="resume.html" class="swap" data-text="Resume"><span>Resume</span></a>
+      <a href="hobbies.html" aria-current="page" class="swap" data-text="Hobbies"><span>Hobbies</span></a>
+      <a href="more.html" class="swap" data-text="More"><span>More</span></a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+<p class="back-link"><a href="hobbies.html" class="swap" data-text="Back"><span>Back</span></a></p>
+<h1>Sketches</h1>
+<div class="sketches">
+  <a href="assets/sketches/dog.jpg" data-view><img src="assets/sketches/dog-small.jpg" width="1100" height="800" alt="Pencil drawing of a small dog"></a>
+  <a href="assets/sketches/collage.jpg" data-view><img src="assets/sketches/collage-small.jpg" width="1100" height="1100" alt="Collage with painted red sponges, paper and foil"></a>
+</div>
+<dialog class="viewer" aria-label="Image viewer">
+  <img alt="">
+  <p></p>
+  <div><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Back</button></div>
+</dialog>
+<script src="viewer.js"></script>
+</main>
+</body>
+</html>
